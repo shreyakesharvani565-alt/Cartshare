@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<html lang="en"> <head>     <meta charset="UTF-8">     
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CartShare | Shop Together</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">🛒 CartShare</div>
+    <span class="tagline">Shop Together. Split Smarter.</span>
+</header>
+
+<main class="hero">
+
+    <section class="hero-content">
+
+        <span class="badge">✨ Smart Collaborative Shopping</span>
+
+        <h1>
+            Shopping is better<br>
+            <span>when shared.</span>
+        </h1>
+
+        <p>
+            Create a shared shopping room, add your favourite
+            products and manage group purchases together.
+        </p>
+
+        <div class="login-box">
+
+            <h2>Get Started</h2>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter your name"
+            >
+
+            <div class="button-group">
+                <button id="createRoomBtn">Create Room</button>
+                <button id="joinRoomBtn">Join Room</button>
+            </div>
+
+
+<div id="joinRoomSection" class="hidden">
+    <input
+        type="text"
+        id="roomCode"
+        placeholder="Enter Room Code"
+    >
+    <button id="submitJoinBtn">Join Now</button>
+</div>
+
+<p id="message"></p>
+        </div>
+
+    </section>
+
+    <section class="hero-image">
+        <div class="shopping-card">
+            <div class="shopping-icon">🛍️</div>
+            <h2>One Cart. One Team.</h2>
+            <p>Everything your group needs in one place.</p>
+            <div class="shopping-items">
+                🥛 Milk &nbsp; 🍞 Bread &nbsp; 🍎 Fruits
+            </div>
+        </div>
+    </section>
+
+</main>
+<section id="dashboard" class="dashboard hidden">
+
+    <header class="dashboard-header">
+        <div>
+            <h1>🛒 CartShare</h1>
+            <p>Shop Together. Split Smarter.</p>
+        </div>
+
+        <div class="room-info">
+            <span>Room Code:</span>
+            <strong id="displayRoomCode"></strong>
+        </div>
+    </header>
+
+    <div class="dashboard-container">
+
+        <section class="products-section">
+            <h2>Available Products</h2>
+
+            <div class="product-grid" id="productGrid"></div>
+        </section>
+
+        <aside class="cart-section">
+
+            <h2>🛍️ Shared Cart</h2>
+
+            <div id="cartItems">
+                <p>Your cart is empty.</p>
+            </div>
+
+            <div class="cart-total">
+                <h3>Total Amount</h3>
+                <h2>₹<span id="totalAmount">0</span></h2>
+            </div>
+
+        </aside>
+
+    </div>
+    <div class="delivery-section">
+
+    <h3>🚚 Free Delivery Progress</h3>
+
+    <p id="deliveryMessage"></p>
+
+    <div class="progress-container">
+        <div id="progressBar"></div>
+    </div>
+
+    <p id="remainingAmount"></p>
+
+</div>
+<section id="receipt" class="receipt hidden">
+
+    <div class="receipt-header">
+        <h1>🛒 CartShare</h1>
+        <p>Group Shopping Receipt</p>
+    </div>
+
+    <div id="receiptDetails"></div>
+
+    <div class="receipt-footer">
+        <h3>Thank you for shopping together!</h3>
+        <p>Shop Together. Split Smarter.</p>
+    </div>
+
+</section>
+<button id="generateReceiptBtn" class="receipt-btn">
+    🧾 Generate Receipt
+</button>
+
+    <section class="activity-section">
+        <h2>Recent Activity</h2>
+        <div id="activityList"></div>
+    </section>
+
+</section>
+
+<script src="js/app.js"></script>
+<script src="js/dashboard.js"></script>
+
+
+</body>
+</html>

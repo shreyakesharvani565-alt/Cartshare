@@ -1,0 +1,90 @@
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 20px 5%;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 30px 5%;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-content > p {
+        margin: 20px auto;
+    }
+
+    .login-box {
+        margin: auto;
+        width: 100%;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .shopping-card {
+        padding: 40px 20px;
+    }
+
+    .dashboard {
+        padding: 20px 4%;
+    }
+
+    .dashboard-container {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cart-item {
+        flex-wrap: wrap;
+    }
+
+    .receipt {
+        padding: 15px;
+        overflow-x: auto;
+    }
+
+    .receipt-table {
+        min-width: 600px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .shopping-card {
+        padding: 30px 15px;
+    }
+
+    .products-section,
+    .cart-section,
+    .activity-section {
+        padding: 16px;
+    }
+
+}
